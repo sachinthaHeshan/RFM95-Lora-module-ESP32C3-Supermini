@@ -64,4 +64,3 @@ pio run -t upload -t monitor
 ```
 
 The serial monitor runs at 115200 baud.
-# RFM95-Lora-module-ESP32C3-Supermini
